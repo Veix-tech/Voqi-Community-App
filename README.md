@@ -8,7 +8,7 @@ This is Voqi, Community App for you'r android
 
 ### Licension - Veix INC Technologies 2026
 ## OS
-for Android , minimal : 8 api 26
+for Android , minimal : 9 api 28
 
 ## Veix Help Center
 https://veixia.wixsite.com/veix-help
